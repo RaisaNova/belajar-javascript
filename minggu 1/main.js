@@ -8,7 +8,7 @@
 // const kuadrat = angka.map(x => x * x);
 // console.log(kuadrat)
 
-//latihan
+//latihan minggu 1/2
 const angka = [1, 2, 3, 4, 5, 6];
 const angkaGenap = angka.filter(x => x % 2 == 0)
 const kuadratGenap = angkaGenap.map(x => x * x)
